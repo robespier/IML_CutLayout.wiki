@@ -16,7 +16,7 @@ Solver - модуль, формирующий массив трансформа�
 
 ### Контур
 
-Замкнутый направленный многоугольник в сплайнах Безье. [Интерфейс](https://github.com/robespier/IML_CutLayout/blob/master/src/interfaces.d.ts#L162), [пример](https://github.com/robespier/IML_CutLayout/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9-%D1%8F%D1%89%D0%B8%D0%BA-Solver#ifigure-example):
+Замкнутый направленный многоугольник в сплайнах Безье. [Интерфейс](https://github.com/robespier/IML_CutLayout/blob/58bb1f0ac695cd569f2f901f3d7581a5e2bd9efb/src/interfaces.d.ts#L183), [пример](https://github.com/robespier/IML_CutLayout/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9-%D1%8F%D1%89%D0%B8%D0%BA-Solver#ifigure-example):
 
 ### [Ограничения](https://github.com/robespier/IML_CutLayout/blob/master/src/interfaces.d.ts#L17):
 * массив порезов (ширины области размещения)
@@ -31,7 +31,7 @@ Solver - модуль, формирующий массив трансформа�
 ### **Решение** 
 Это массив размещений оригинального контура `[угол поворота, [x, y]]`, область размещения, которая получилась при данной раскладке и исходные размеры вала и пореза, для которых рассчитано решение. Всё это в общей системе координат.
 
-Тут [пример](https://github.com/robespier/IML_CutLayout/blob/master/src/panel/services/3075_eticetka.ai.ts) готового решения и [интерфейс](https://github.com/robespier/IML_CutLayout/blob/master/src/interfaces.d.ts#L176).
+Тут [пример](https://github.com/robespier/IML_CutLayout/blob/master/src/panel/services/3075_eticetka.ai.ts) готового решения и [интерфейс](https://github.com/robespier/IML_CutLayout/blob/58bb1f0ac695cd569f2f901f3d7581a5e2bd9efb/src/interfaces.d.ts#L199).
 
 ## А так же
 
